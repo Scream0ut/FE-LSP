@@ -1,0 +1,24 @@
+/* Reset dasar */
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f5f7fa; /* area konten terang */
+  color: #1f1f1f;
+}
+
+/* Pastikan teks horizontal normal (jika ada style global yang bikin vertikal) */
+* {
+  writing-mode: horizontal-tb !important;
+  text-orientation: mixed !important;
+}
+
+/* Agar Card tidak nempel pinggir */
+.page-container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 12px;
+}
